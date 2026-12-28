@@ -134,6 +134,16 @@ Ustanovenie § 5 (nadpis „Právne postavenie podniku“) upravuje právnu subj
 
 **Príklad:** Veriteľ podniku, ktorý nedostal zaplatené za dodávky, žaluje štát s odôvodnením, že podnik „patrí štátu“. Žaloba neobstojí, pretože podľa § 5 ods. 2 štát za záväzky podniku nezodpovedá, ak to zákon výslovne neustanovuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/136/2023](https://obcan.justice.sk/content/public/item/83cfa65c-22eb-4657-8221-993def46b4cf) — 29. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-136-2023.md)
+  > „Poukazujúc na vyššie uvedené dovolací súd na dovolaciu otázku odpovedá, že v prípade, ak je správcom lesného majetku vo vlastníctve štátu štátny podnik, jeho aktívna vecná legitimácia sa posudzuje (aj) podľa zákona č. 111/1990 Zb. o štátnom podniku.“
+  >
+  > „Ako obiter dictum dovolací súd uvádza, že podľa § 5 ods. 1 zákona č. 111/1990 Zb. je podnik právnickou osobou; vystupuje v právnych vzťahoch vo svojom mene a nesie zodpovednosť vyplývajúcu z týchto vzťahov, čím je daná podmienka konania vo vlastnom mene;“
+- *NSS SR* [2Sfk/4/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-4-2025.md)
+  > „K zodpovednosti štátu za hospodárenie sťažovateľa možno uviesť, že štát nezodpovedá za záväzky štátneho podniku, ak zákon neustanovuje inak … Zákon teda zodpovednosť štátu za hospodárenie sťažovateľa úplne nevylučuje. Zodpovednosť za hospodársky výsledok podnikateľa však nemôže byť kľúčovou podmienkou pre posúdenie postavenia verejného obstarávateľa, pretože za určitých okolností môže by za verejného obstarávateľa uznaná i súkromná právnická osoba.“
+  *Poznámka:* Na vynechanom mieste súd odkazuje na § 5 ods. 2 zákona; vec sa týkala postavenia štátneho podniku ako verejného obstarávateľa.
+
 ### § 6 — Majetkové postavenie podniku
 
 **Znenie predpisu:**
@@ -167,6 +177,14 @@ Ustanovenie § 6 upravuje majetkové postavenie podniku a je kľúčom k pochope
 **Odsek 5** oprávňuje zakladateľa zvýšiť kmeňové imanie o ďalšie veci a majetkové práva, ak je to nevyhnutné na zabezpečenie činnosti podniku. Formálne sa zvýšenie premieta do zmeny zakladacej listiny podľa § 13 ods. 3.
 
 **Príklad:** Riaditeľ podniku chce poskytnúť pozemok v správe podniku ako záloh na úver dcérskej spoločnosti obchodného partnera. Takýto úkon je podľa § 6 ods. 3 neprípustný, pretože by ním podnik zabezpečoval záväzok tretej osoby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/136/2023](https://obcan.justice.sk/content/public/item/83cfa65c-22eb-4657-8221-993def46b4cf) — 29. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-136-2023.md)
+  > „podľa § 6 ods. 1 zákona č. 111/1990 Zb. podnik hospodári s vecami a majetkovými právami zverenými mu pri jeho založení a ďalej s vecami a majetkovými právami nadobudnutými v priebehu jeho podnikania. Veci, s ktorými podnik hospodári, sú v štátnom vlastníctve, čím je daná podmienka konania na účet vlastníka (zastúpeného) ako dva predpoklady tzv. nepriameho zastúpenia.“
+  >
+  > „Aj zodpovednostný právny vzťah z protiprávneho konania alebo porušenia zmluvnej povinnosti je právnym vzťahom, v ktorom LESY Slovenskej republiky, štátny podnik, vzhľadom na hospodárenie so zvereným majetkom vystupujú vo svojom mene; právny vzťah náhrady škody je záväzkovým právnym vzťahom so vzájomne korelujúcimi právami a povinnosťami tomuto záväzkovému vzťahu zodpovedajúcimi.“
+  *Poznámka:* Ide o obiter dictum; súd parafrázuje staršie znenie § 6 ods. 1 („hospodári“), aktuálne znenie hovorí o správe majetku štátu („spravuje“).
 
 #### Finančné postavenie podniku
 

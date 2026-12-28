@@ -39,7 +39,7 @@ Pri každom ustanovení je uvedené jeho doslovné znenie (vrátane poznámok po
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení, a preto sú v ňom zachované aj zjavné nepresnosti zdroja, na ktoré výklad upozorňuje. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.** Poznámky pod čiarou zákona odkazujú aj na viaceré historické predpisy (napr. Hospodársky zákonník č. 109/1964 Zb., zákon č. 121/1962 Zb. o hospodárskej arbitráži) a na skôr platné znenia; komentár tieto odkazy reprodukuje tak, ako ich uvádza zdroj.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení, a preto sú v ňom zachované aj zjavné nepresnosti zdroja, na ktoré výklad upozorňuje. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Poznámky pod čiarou zákona odkazujú aj na viaceré historické predpisy (napr. Hospodársky zákonník č. 109/1964 Zb., zákon č. 121/1962 Zb. o hospodárskej arbitráži) a na skôr platné znenia; komentár tieto odkazy reprodukuje tak, ako ich uvádza zdroj.
 
 ## Licencia a výhrada
 
