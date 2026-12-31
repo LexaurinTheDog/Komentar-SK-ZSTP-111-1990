@@ -38,6 +38,10 @@ Odsek 2 definuje pracovný kolektív ako zamestnancov vykonávajúcich práce v 
 
 #### Prvá hlava — Postavenie a riadenie podniku
 
+**Podnikateľské postavenie pri nájme.** Najvyšší súd pri posúdení prijímania úplatkov vychádzal z postavenia štátneho podniku ako podnikateľského subjektu podľa odseku 1. Osobitne skúmal vlastníctvo prenajímaných vecí podľa § 6 ods. 1. Podnikateľská povaha prenajímateľa tak nevylučovala, že pri nakladaní so štátnym majetkom obstarával vec všeobecného záujmu.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
 ### § 3 — Štát a podnik
 
 **Znenie predpisu:**
@@ -187,6 +191,10 @@ Ustanovenie § 6 upravuje majetkové postavenie podniku a je kľúčom k pochope
   *Poznámka:* Ide o obiter dictum; súd parafrázuje staršie znenie § 6 ods. 1 („hospodári“), aktuálne znenie hovorí o správe majetku štátu („spravuje“).
 
 #### Finančné postavenie podniku
+
+**Vlastníctvo predmetu nájmu ako samostatný dôvod.** Popri bezpečnostných podmienkach likvidácie banského diela zdôraznil súd aj majetkovú stránku nájmu. Pozemky a hmotný investičný majetok spravované podnikom patrili štátu. Už v správe štátneho majetku a nakladaní s ním videl súd obstarávanie veci všeobecného záujmu pri posúdení prijímania úplatkov.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
 
 ### § 7
 
