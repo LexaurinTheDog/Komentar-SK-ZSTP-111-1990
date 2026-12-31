@@ -128,6 +128,10 @@ Ustanovenie § 19 je najrozsiahlejším ustanovením zákona a komplexne upravuj
 
 **Príklad:** Riaditeľ bez overenia bonity dlžníka predá tovar na faktúru firme, o ktorej z verejných zdrojov vedel, že je v platobných problémoch, a podniku vznikne škoda 3-násobku jeho ročného príjmu. Riaditeľ zodpovedá za porušenie odbornej starostlivosti, ale náhradu možno od neho požadovať najviac do výšky ročného príjmu podľa § 19 ods. 4.
 
+**Záujem podniku a motivácia riaditeľa.** Prvostupňový súd spojil prijímanie úplatkov s porušením povinnosti riaditeľa postupovať s odbornou starostlivosťou a neuprednostniť vlastný záujem. Odvolací súd v konaní 2To/13/2014 rozsudok voči riaditeľovi zrušil. Pri novej kvalifikácii podľa § 329 ods. 1 Trestného zákona ponechal uprednostnenie vlastného záujmu v opise na vysvetlenie motivácie.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 31. 7. 2014, [1T/23/2013](https://obcan.justice.sk/content/public/item/4ed55d9b-5bf2-4baa-b97e-f9dfe60f4040), ECLI:SK:SSPK:2014:9513100142.3.*
+
 ### § 19a — Výberové konanie na riaditeľa podniku, predsedu a členov rady
 
 **Znenie predpisu:**
@@ -171,6 +175,10 @@ Ustanovenie § 19a upravuje **výberové konanie** na riaditeľa, predsedu a čl
 Ustanovenie sleduje transparentnosť a odpolitizovanie obsadzovania vrcholových funkcií v štátnych podnikoch. Do skončenia výberového konania môže zakladateľ dočasne poveriť výkonom funkcie riaditeľa vedúceho zamestnanca (§ 19 ods. 2 tretia veta); pre predsedu a členov rady podobnú možnosť zákon neupravuje.
 
 **Príklad:** Komisia určí poradie: 1. uchádzač A, 2. uchádzač B. Zakladateľ vymenuje B, pretože ho považuje za vhodnejšieho. Postupuje tým v rozpore s § 19a ods. 4.
+
+**Výberové konanie pri úvahe o zákaze činnosti.** Najvyšší súd pri rozhodovaní o návrhu zakázať odsúdenému výkon funkcie riaditeľa štátneho podniku zohľadnil aj reálne podmienky výberového konania. V spojení s odsúdením a uloženým trestom ho viedli k záveru, že ďalší zákaz nie je potrebný. Súd tu posudzoval potrebu trestu v konkrétnej veci.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
 
 ### § 20 — Zloženie rady a jej funkčné obdobie
 
